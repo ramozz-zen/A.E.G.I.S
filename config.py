@@ -74,8 +74,8 @@ COLOR_BTN_DANGER_HOVER = (86, 78, 218)
 # MAPA DE CÉLULAS DA TABELA OFICIAL `assets/lgp_alphabet.jpg`
 # (Permite destacar ao vivo a letra detetada diretamente sobre a imagem!)
 # ==============================================================================
-ALPHABET_GRID_COLS = (0.045, 0.224, 0.402, 0.581, 0.760, 0.938)
-ALPHABET_GRID_ROWS = (0.035, 0.184, 0.340, 0.496, 0.653, 0.809, 0.958)
+ALPHABET_GRID_COLS = (0.035, 0.218, 0.402, 0.584, 0.770, 0.964)
+ALPHABET_GRID_ROWS = (0.033, 0.184, 0.342, 0.500, 0.656, 0.813, 0.962)
 ALPHABET_LETTER_CELLS: dict[str, tuple[int, int]] = {
     "A": (0, 0), "B": (0, 1), "C": (0, 2), "D": (0, 3), "E": (0, 4),
     "F": (1, 0), "G": (1, 1), "H": (1, 2), "I": (1, 3), "J": (1, 4),
